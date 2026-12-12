@@ -3,8 +3,8 @@
 import os
 
 TIP = (
-    "Tip: Take only two gummy vitamins; six at midnight "
-    "means dinner was dessert with a dosage label."
+    "Tip: Take only two gummy vitamins; six at midnight is how "
+    "dessert with a dosage label still gives you cavities."
 )
 
 
